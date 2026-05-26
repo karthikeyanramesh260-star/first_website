@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Karthikeyan - Electronics and Communication Engineering student at Sona College of Technology. Showcasing projects in Embedded Systems, Cloud Security, and Software Development.">
+    <meta name="keywords" content="Karthikeyan, Portfolio, ECE Student, Sona College of Technology, Embedded Systems, Cloud Security, Video Wave Mitigation, Software Engineer">
+    <meta name="author" content="Karthikeyan">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Karthikeyan | ECE & Tech Portfolio">
+    <meta property="og:description" content="Explore the futuristic developer portfolio of Karthikeyan, ECE Student & Tech Innovator.">
+    <meta property="og:image" content="">
+    
+    <title>Karthikeyan | Future Tech Innovator</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Custom Cursor -->
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+    <div class="custom-cursor-outline" id="cursor-outline"></div>
+
+    <!-- Glowing Background Orbs -->
+    <div class="bg-glow bg-glow-primary"></div>
+    <div class="bg-glow bg-glow-secondary"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" id="nav-logo">
+                <span class="logo-accent">&lt;</span>Karthikeyan<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#hero" class="nav-link active" data-sec="hero">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link" data-sec="about">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link" data-sec="skills">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link" data-sec="projects">Projects</a></li>
+                <li class="nav-item"><a href="#education" class="nav-link" data-sec="education">Education</a></li>
+                <li class="nav-item"><a href="#achievements" class="nav-link" data-sec="achievements">Achievements</a></li>
+                <li class="nav-item"><a href="#certificates" class="nav-link" data-sec="certificates">Certificates</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link" data-sec="contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark theme">
+                    <i data-lucide="moon" class="theme-icon moon-icon"></i>
+                    <i data-lucide="sun" class="theme-icon sun-icon"></i>
+                </button>
+                
+                <!-- Hamburger Menu for Mobile -->
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Open navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <canvas id="particles-canvas" class="particles-canvas"></canvas>
+            
+            <div class="hero-container container">
+                <div class="hero-content">
+                    <div class="hero-badge reveal">
+                        <span class="badge-dot"></span>
+                        <span class="badge-text">Available for Internships & Projects</span>
+                    </div>
+                    
+                    <h1 class="hero-title reveal">
+                        Hi, I'm <span class="gradient-text">Karthikeyan</span>
+                    </h1>
+                    
+                    <h2 class="hero-subtitle reveal">
+                        <span class="typing-text-wrapper">
+                            <span id="typing-text"></span><span class="typing-cursor">|</span>
+                        </span>
+                    </h2>
+                    
+                    <p class="hero-description reveal">
+                        Electronics & Communication Engineering student pushing the boundaries of Embedded Systems, Cloud Infrastructure, and Software Innovation.
+                    </p>
+                    
+                    <div class="hero-ctas reveal">
+                        <a href="#projects" class="btn btn-primary" id="cta-view-projects">
+                            <span>View Projects</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" id="cta-contact">
+                            <span>Contact Me</span>
+                            <i data-lucide="send"></i>
+                        </a>
+                        <a href="#" class="btn btn-tertiary" id="cta-download-resume" download>
+                            <span>Download Resume</span>
+                            <i data-lucide="download"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper reveal">
+                    <div class="hero-image-frame hover-tilt">
+                        <div class="frame-glow"></div>
+                        <div class="tech-ring ring-1"></div>
+                        <div class="tech-ring ring-2"></div>
+                        <div class="photo-overlay"></div>
+                        <img src="profile.png" alt="Karthikeyan Ramesh Profile Photo" class="profile-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="profile-photo-fallback">
+                            <i data-lucide="user" class="fallback-icon"></i>
+                            <span class="fallback-text">Place profile.png here</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll down to About section">
+                    <span class="mouse-icon">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="scroll-arrow"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">01 / PROFILE</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card-left glass-card reveal">
+                        <div class="card-glow"></div>
+                        <div class="tech-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                            <span class="terminal-title">system_info.sh</span>
+                        </div>
+                        <div class="card-content">
+                            <h3>Future Innovator & ECE Student</h3>
+                            <p>
+                                Currently pursuing my Bachelor of Engineering in **Electronics and Communication Engineering** at **Sona College of Technology**. I reside at the intersection of hardware logic and software scalability.
+                            </p>
+                            <p>
+                                I am passionate about engineering systems that are secure, responsive, and intelligent. Whether building embedded microcontrollers or setting up cloud security filters to defeat heavy network attacks, I focus on creating high-performance architectural solutions.
+                            </p>
+                            
+                            <div class="personal-details-grid">
+                                <div class="detail-item">
+                                    <span class="detail-label">Institution:</span>
+                                    <span class="detail-val">Sona College of Technology</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Department:</span>
+                                    <span class="detail-val">Electronics & Communication</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Focus Areas:</span>
+                                    <span class="detail-val">Embedded, Cloud Sec, AI Tools</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-interests reveal">
+                        <h3 class="interests-title">Core Passions</h3>
+                        
+                        <div class="interests-grid">
+                            <!-- Embedded Systems -->
+                            <div class="interest-card glass-card hover-tilt">
+                                <div class="interest-icon">
+                                    <i data-lucide="cpu"></i>
+                                </div>
+                                <h4>Embedded Systems</h4>
+                                <p>Designing firmware, configuring hardware interfaces, and building with microcontrollers.</p>
+                            </div>
+
+                            <!-- Cloud Security -->
+                            <div class="interest-card glass-card hover-tilt">
+                                <div class="interest-icon">
+                                    <i data-lucide="shield-check"></i>
+                                </div>
+                                <h4>Cloud Security</h4>
+                                <p>Securing networks, mitigating traffic threats, and creating robust digital defenses.</p>
+                            </div>
+
+                            <!-- AI Tools -->
+                            <div class="interest-card glass-card hover-tilt">
+                                <div class="interest-icon">
+                                    <i data-lucide="brain-circuit"></i>
+                                </div>
+                                <h4>AI Tools</h4>
+                                <p>Leveraging artificial intelligence to accelerate coding, analysis, and solution design.</p>
+                            </div>
+
+                            <!-- Communication Systems -->
+                            <div class="interest-card glass-card hover-tilt">
+                                <div class="interest-icon">
+                                    <i data-lucide="radio"></i>
+                                </div>
+                                <h4>Communication</h4>
+                                <p>Understanding signals, high-frequency transmitters, and networking protocols.</p>
+                            </div>
+                            
+                            <!-- Software Development -->
+                            <div class="interest-card glass-card hover-tilt">
+                                <div class="interest-icon">
+                                    <i data-lucide="code-2"></i>
+                                </div>
+                                <h4>Software Dev</h4>
+                                <p>Writing clean, maintainable code using C, Python, SQL, and modern web tech.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">02 / CORE STACK</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="skills-layout">
+                    <!-- Programming & Software -->
+                    <div class="skills-category-card glass-card reveal">
+                        <div class="card-glow"></div>
+                        <h3 class="category-title"><i data-lucide="terminal"></i> Software & Databases</h3>
+                        <div class="skills-grid-list">
+                            
+                            <div class="skill-progress-wrapper">
+                                <div class="skill-info">
+                                    <span class="skill-name">C Programming</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" data-width="90%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-progress-wrapper">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" data-width="85%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-progress-wrapper">
+                                <div class="skill-info">
+                                    <span class="skill-name">SQL / DBMS</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" data-width="80%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-progress-wrapper">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML/CSS</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" data-width="85%"></div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Hardware & ECE Core -->
+                    <div class="skills-category-card glass-card reveal">
+                        <div class="card-glow"></div>
+                        <h3 class="category-title"><i data-lucide="layers"></i> Hardware & ECE Core</h3>
+                        <div class="skills-grid-list">
+                            
+                            <div class="skill-progress-wrapper">
+                                <div class="skill-info">
+                                    <span class="skill-name">ARM Microprocessor</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" data-width="75%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-progress-wrapper">
+                                <div class="skill-info">
+                                    <span class="skill-name">8051 Microcontroller</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" data-width="80%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-progress-wrapper">
+                                <div class="skill-info">
+                                    <span class="skill-name">Analog Communication</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" data-width="85%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-progress-wrapper">
+                                <div class="skill-info">
+                                    <span class="skill-name">Signals and Systems</span>
+                                    <span class="skill-percent">70%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" data-width="70%"></div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Interactive ECE Chip Model Concept -->
+                <div class="skills-interactive-footer glass-card reveal">
+                    <div class="chip-graphic">
+                        <div class="chip-core">ECE</div>
+                        <div class="chip-pin pin-l1"></div>
+                        <div class="chip-pin pin-l2"></div>
+                        <div class="chip-pin pin-l3"></div>
+                        <div class="chip-pin pin-r1"></div>
+                        <div class="chip-pin pin-r2"></div>
+                        <div class="chip-pin pin-r3"></div>
+                    </div>
+                    <div class="chip-desc">
+                        <h4>Synergy of Hardware and Software</h4>
+                        <p>Combining the mathematical foundations of Signals & Analog Systems with modern computing logic to engineer robust IoT nodes and smart devices.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">03 / CREATIONS</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Video Wave Mitigation -->
+                    <div class="project-card glass-card hover-tilt reveal" id="project-video-wave">
+                        <div class="project-img-wrapper">
+                            <!-- Custom CSS-based sci-fi cyber display illustration -->
+                            <div class="project-cyber-display sec-project">
+                                <div class="cyber-scanline"></div>
+                                <div class="radar-circle"></div>
+                                <div class="pulse-nodes">
+                                    <span class="pulse-node node-1"></span>
+                                    <span class="pulse-node node-2"></span>
+                                    <span class="pulse-node node-3"></span>
+                                </div>
+                                <div class="cyber-readout">DDoS ATTACK MITIGATED - 99.8% FILTERED</div>
+                            </div>
+                            <div class="project-tag">Cloud Security</div>
+                        </div>
+                        <div class="project-details">
+                            <h3>Video Wave Mitigation</h3>
+                            <p>
+                                A cloud security architecture project designed to mitigate high-bandwidth DDoS attacks using intelligent traffic filtering, proxy nodes, and secure cloud infrastructure. Protects video streaming pipelines from degradation during severe network flooding.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span>Cloud Security</span>
+                                <span>Traffic Filtering</span>
+                                <span>DDoS Defense</span>
+                                <span>Network Security</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/karthikeyanramesh260-star" target="_blank" rel="noopener noreferrer" class="project-link-btn" aria-label="View source code on GitHub">
+                                    <i data-lucide="github"></i> Code
+                                </a>
+                                <a href="#" class="project-link-btn" aria-label="View live demo link">
+                                    <i data-lucide="external-link"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Placeholder 2 -->
+                    <div class="project-card glass-card hover-tilt reveal placeholder-card">
+                        <div class="project-img-wrapper">
+                            <div class="project-cyber-display empty-project">
+                                <div class="lock-icon-container">
+                                    <i data-lucide="cpu" class="lock-icon"></i>
+                                </div>
+                                <div class="cyber-readout">SYSTEM STATUS: INITIALIZING NEXT_GEN_PROJECT...</div>
+                            </div>
+                            <div class="project-tag">Embedded Systems</div>
+                        </div>
+                        <div class="project-details">
+                            <h3>Next-Gen IoT Gateway</h3>
+                            <p>
+                                Upcoming project focusing on real-time sensor array processing using ARM Cortex microprocessors, optimized for low-power operation and encrypted telemetry transmission over secure networks.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span>ARM Microprocessor</span>
+                                <span>RTOS</span>
+                                <span>MQTT</span>
+                                <span>AES Encryption</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="project-link-placeholder"><i data-lucide="lock"></i> Coming Soon</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Placeholder 3 -->
+                    <div class="project-card glass-card hover-tilt reveal placeholder-card">
+                        <div class="project-img-wrapper">
+                            <div class="project-cyber-display empty-project">
+                                <div class="lock-icon-container">
+                                    <i data-lucide="brain" class="lock-icon"></i>
+                                </div>
+                                <div class="cyber-readout">SYSTEM STATUS: TRAINING MODEL...</div>
+                            </div>
+                            <div class="project-tag">AI & DBMS</div>
+                        </div>
+                        <div class="project-details">
+                            <h3>Intelligent Telemetry Analyzer</h3>
+                            <p>
+                                Future application utilizing Python machine learning libraries to analyze communication signal degradation and predict micro-controller component failures in industrial settings.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span>Python</span>
+                                <span>SQL / DBMS</span>
+                                <span>Machine Learning</span>
+                                <span>Signals</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="project-link-placeholder"><i data-lucide="lock"></i> Coming Soon</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">04 / PATHWAY</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-track"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-node">
+                            <div class="node-glow"></div>
+                        </div>
+                        <div class="timeline-content glass-card hover-tilt">
+                            <div class="card-glow"></div>
+                            <div class="timeline-date">2023 - Present</div>
+                            <h3 class="timeline-title">Bachelor of Engineering (B.E.)</h3>
+                            <h4 class="timeline-org">Sona College of Technology</h4>
+                            <p class="timeline-desc">
+                                Specializing in **Electronics and Communication Engineering**. Currently mastering microcontrollers, digital logic, signals & systems, and combining academic engineering concepts with software applications.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>CGPA: 8.33</span>
+                                <span>Embedded Systems</span>
+                                <span>Microprocessors</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 (Class 12) -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-node">
+                            <div class="node-glow"></div>
+                        </div>
+                        <div class="timeline-content glass-card hover-tilt">
+                            <div class="card-glow"></div>
+                            <div class="timeline-date">2021 - 2023</div>
+                            <h3 class="timeline-title">Class 12 (HSC)</h3>
+                            <h4 class="timeline-org">Higher Secondary Education</h4>
+                            <p class="timeline-desc">
+                                Strengthened core mathematical and scientific foundations, specializing in Physics, Chemistry, and Mathematics, setting up a solid analytical background for engineering.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>Score: 82%</span>
+                                <span>Mathematics</span>
+                                <span>Physics</span>
+                                <span>Computer Science</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 (Class 10) -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-node">
+                            <div class="node-glow"></div>
+                        </div>
+                        <div class="timeline-content glass-card hover-tilt">
+                            <div class="card-glow"></div>
+                            <div class="timeline-date">2019 - 2021</div>
+                            <h3 class="timeline-title">Class 10 (SSLC)</h3>
+                            <h4 class="timeline-org">Secondary Education</h4>
+                            <p class="timeline-desc">
+                                Completed primary and secondary school training with a strong focus on general science, mathematics, and fundamental logic.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>Score: 92%</span>
+                                <span>General Science</span>
+                                <span>Mathematics</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">05 / MILESTONES</span>
+                    <h2 class="section-title">Achievements</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="achievements-grid">
+                    <!-- Techathon -->
+                    <div class="achievement-card glass-card hover-tilt reveal">
+                        <div class="card-glow"></div>
+                        <div class="achievement-icon-wrapper">
+                            <i data-lucide="trophy" class="ach-icon"></i>
+                        </div>
+                        <h3>Techathon Participation</h3>
+                        <p>
+                            Collaborated with interdisciplinary teams to draft solution prototypes under constraints, pitching technical system architectures and cloud ideas to experienced panels.
+                        </p>
+                        <span class="achievement-tag">Hackathon</span>
+                    </div>
+
+                    <!-- Workshops -->
+                    <div class="achievement-card glass-card hover-tilt reveal">
+                        <div class="card-glow"></div>
+                        <div class="achievement-icon-wrapper">
+                            <i data-lucide="award" class="ach-icon"></i>
+                        </div>
+                        <h3>Engineering Workshops</h3>
+                        <p>
+                            Actively participated in seminars covering microcontrollers, IoT standards, and next-generation communication networks, updating technical expertise with the latest industry frameworks.
+                        </p>
+                        <span class="achievement-tag">Technical Seminar</span>
+                    </div>
+
+                    <!-- Aptitude Training -->
+                    <div class="achievement-card glass-card hover-tilt reveal">
+                        <div class="card-glow"></div>
+                        <div class="achievement-icon-wrapper">
+                            <i data-lucide="trending-up" class="ach-icon"></i>
+                        </div>
+                        <h3>Aptitude & Logical Training</h3>
+                        <p>
+                            Completed rigorous logical reasoning, quantitative analysis, and verbal communication courses, optimizing analytical speed and problem-solving mechanisms.
+                        </p>
+                        <span class="achievement-tag">Professional Prep</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="certificates-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">06 / CREDENTIALS</span>
+                    <h2 class="section-title">Certifications</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="certificates-grid">
+                    <!-- Certificate 1 -->
+                    <div class="certificate-card glass-card hover-tilt reveal" data-cert="embedded">
+                        <div class="card-glow"></div>
+                        <div class="cert-header">
+                            <div class="cert-icon-wrapper">
+                                <i data-lucide="cpu" class="cert-icon"></i>
+                            </div>
+                            <span class="cert-issuer">NPTEL / Swayam</span>
+                        </div>
+                        <h3>Microprocessors & Microcontrollers</h3>
+                        <p>Advanced study on 8086 microprocessors, 8051 microcontrollers, peripheral interfacing, and assembly language logic.</p>
+                        <button class="btn-cert-view" data-cert-id="NPTEL-MPMC-2025" data-cert-title="Microprocessors & Microcontrollers" data-cert-issuer="NPTEL / Swayam" data-cert-desc="Successfully completed advanced evaluation in CPU architectures, memory configurations, digital interface devices, and assembly language firmware development.">
+                            <span>View Certificate</span>
+                            <i data-lucide="eye"></i>
+                        </button>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="certificate-card glass-card hover-tilt reveal" data-cert="cloud">
+                        <div class="card-glow"></div>
+                        <div class="cert-header">
+                            <div class="cert-icon-wrapper">
+                                <i data-lucide="shield-check" class="cert-icon"></i>
+                            </div>
+                            <span class="cert-issuer">Google Cloud</span>
+                        </div>
+                        <h3>Cloud Security Fundamentals</h3>
+                        <p>Focusing on IAM policies, network security virtualization, traffic filtering architectures, and DDoS threat modeling.</p>
+                        <button class="btn-cert-view" data-cert-id="GC-SEC-BAS-489" data-cert-title="Cloud Security Fundamentals" data-cert-issuer="Google Cloud" data-cert-desc="Demonstrated practical proficiency in secure network provisioning, identity access controls, DDoS architecture mitigation, and encryption in transit.">
+                            <span>View Certificate</span>
+                            <i data-lucide="eye"></i>
+                        </button>
+                    </div>
+
+                    <!-- Certificate 3 -->
+                    <div class="certificate-card glass-card hover-tilt reveal" data-cert="aws">
+                        <div class="card-glow"></div>
+                        <div class="cert-header">
+                            <div class="cert-icon-wrapper">
+                                <i data-lucide="cloud" class="cert-icon"></i>
+                            </div>
+                            <span class="cert-issuer">AWS Academy</span>
+                        </div>
+                        <h3>Cloud Architect Practitioner</h3>
+                        <p>Core knowledge on AWS cloud design, security frameworks, compute models, VPC networking, and database structures.</p>
+                        <button class="btn-cert-view" data-cert-id="AWS-ACAD-CAP-381" data-cert-title="Cloud Architect Practitioner" data-cert-issuer="AWS Academy" data-cert-desc="Completed standard academic training in cloud systems planning, computing virtualization, database scalability, and IAM security profiles.">
+                            <span>View Certificate</span>
+                            <i data-lucide="eye"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certificate Hologram Modal Overlay -->
+            <div class="cert-modal-overlay" id="cert-modal">
+                <div class="cert-modal-content glass-card">
+                    <button class="cert-modal-close" id="cert-modal-close-btn" aria-label="Close certificate viewer">&times;</button>
+                    <div class="cert-hologram">
+                        <div class="hologram-grid"></div>
+                        <div class="hologram-border"></div>
+                        <div class="hologram-body">
+                            <div class="holo-header">
+                                <div class="holo-logo">
+                                    <span class="logo-accent">&lt;</span>K<span class="logo-accent">/&gt;</span>
+                                </div>
+                                <div class="holo-title-block">
+                                    <span class="holo-meta">SECURE VERIFIED CREDENTIAL</span>
+                                    <h3>CERTIFICATE OF COMPLETION</h3>
+                                </div>
+                            </div>
+                            
+                            <div class="holo-content">
+                                <span class="holo-label">This technical certificate is awarded to</span>
+                                <h4 class="holo-recipient">KARTHIKEYAN</h4>
+                                <span class="holo-label">for completing credentials in</span>
+                                <h2 class="holo-course" id="holo-course-title">Microprocessors & Microcontrollers</h2>
+                                <p class="holo-desc" id="holo-course-desc">Advanced systems architectures, logic gates interfacing, and communication protocols.</p>
+                            </div>
+
+                            <div class="holo-footer">
+                                <div class="holo-sign-box">
+                                    <div class="holo-signature">SYSTEMS SECURE</div>
+                                    <span class="holo-label">Verified Sign</span>
+                                </div>
+                                <div class="holo-meta-box">
+                                    <span class="holo-meta">ID: <span id="holo-cert-id">NPTEL-MPMC-2025</span></span>
+                                    <span class="holo-meta">SHA-256: <span id="holo-cert-hash">9b6a3602...fc1a9579</span></span>
+                                    <span class="holo-meta">Status: ACTIVE</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">07 / NETWORK</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="contact-layout">
+                    <!-- Contact Details / Info -->
+                    <div class="contact-info-container reveal">
+                        <h3 class="contact-heading">Let's build something futuristic together.</h3>
+                        <p class="contact-subheading">
+                            I am open to discussions regarding embedded projects, cloud security collaborations, software engineering roles, or hackathons. Reach out!
+                        </p>
+                        
+                        <div class="contact-links-list">
+                            <a href="mailto:karthikeyanramesh260@gmail.com" class="contact-link-item glass-card" id="contact-email-link">
+                                <div class="item-icon-box"><i data-lucide="mail"></i></div>
+                                <div class="item-details">
+                                    <span class="item-label">Email Me</span>
+                                    <span class="item-value">karthikeyanramesh260@gmail.com</span>
+                                </div>
+                            </a>
+                            
+                            <a href="https://www.linkedin.com/in/karthikeyan-ramesh-27801b324?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" class="contact-link-item glass-card" id="contact-linkedin-link">
+                                <div class="item-icon-box"><i data-lucide="linkedin"></i></div>
+                                <div class="item-details">
+                                    <span class="item-label">LinkedIn Connection</span>
+                                    <span class="item-value">karthikeyan-ramesh-27801b324</span>
+                                </div>
+                            </a>
+                            
+                            <a href="https://github.com/karthikeyanramesh260-star" target="_blank" rel="noopener noreferrer" class="contact-link-item glass-card" id="contact-github-link">
+                                <div class="item-icon-box"><i data-lucide="github"></i></div>
+                                <div class="item-details">
+                                    <span class="item-label">GitHub Repos</span>
+                                    <span class="item-value">karthikeyanramesh260-star</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container glass-card reveal">
+                        <div class="card-glow"></div>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name" class="form-label">Full Name</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="user" class="input-icon"></i>
+                                    <input type="text" id="form-name" class="form-input" placeholder="Tony Stark" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-email" class="form-label">Email Address</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="at-sign" class="input-icon"></i>
+                                    <input type="email" id="form-email" class="form-input" placeholder="tony@stark.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-subject" class="form-label">Subject</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="message-square" class="input-icon"></i>
+                                    <input type="text" id="form-subject" class="form-input" placeholder="Project collaboration request" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message" class="form-label">Message</label>
+                                <div class="input-wrapper">
+                                    <textarea id="form-message" class="form-input form-textarea" placeholder="Describe the idea or project details..." required></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit" id="form-submit-btn">
+                                <span>Send Encrypted Message</span>
+                                <i data-lucide="arrow-right"></i>
+                            </button>
+                            
+                            <!-- Form feedback overlay -->
+                            <div class="form-feedback-overlay" id="form-feedback">
+                                <div class="feedback-content">
+                                    <i data-lucide="shield-alert" class="feedback-icon" id="feedback-icon"></i>
+                                    <h4 id="feedback-title">Transmission Successful</h4>
+                                    <p id="feedback-desc">Message secure and sent.</p>
+                                    <button type="button" class="btn btn-secondary btn-sm" id="feedback-close-btn">Dismiss</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-layout">
+                <div class="footer-left">
+                    <p>&copy; 2026 Karthikeyan. Built with core digital electronics & software layers.</p>
+                </div>
+                <div class="footer-right">
+                    <a href="#hero" class="back-to-top-btn" aria-label="Back to top">
+                        <span>Back to top</span>
+                        <i data-lucide="arrow-up"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+</body>
+</html>
